@@ -1,0 +1,396 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Jost', sans-serif;
+    list-style : none;
+    text-decoration: none;
+}
+:root{
+  --text-color:white;
+  --bg-color:  rgb(15, 15, 15);
+  
+}
+
+body{
+  background-color:var(--bg-color);
+  color: var(--text-color);
+}
+header{
+    top: 0;
+    z-index: 999;
+    position: sticky;
+    height:100px;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;        
+    width: 100%;
+    background-color:rgb(15, 15, 15);
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.3) ;
+}
+
+.logo{
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    margin-right: 100px;
+}
+
+.logo i{
+    font-size: 1.5rem;
+    margin-right: 5px;
+}
+
+.navbar{
+    display: flex;
+}
+.navbar a{
+    color: #2c2c2c;
+    font-size: 16px;
+    text-transform: capitalize;
+    padding: 10px 20px;
+    font-weight: 400;
+    transform: all 0.42s ease;
+}
+.navbar a:hover{
+    color: coral;
+}
+.icons{
+    display: flex ;
+    align-items: center;
+}
+.icons i{
+    margin-right: 20px;
+    color: #7c7c7c;
+    font-size: 20px ;
+    transition: all 0.42s ease;
+}
+.icons i:hover{
+    transform: scale(1.3);
+    color: rgb(15, 15, 15);
+}
+ /* cover start*/
+
+ .home {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.cover {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+}
+
+.cover img {
+    width: 100%;
+    height: 50%;
+    max-width: 100%;
+    display: block;
+  }
+
+  .home h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+  
+  .home p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+  }
+  
+  .home .main-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #fff;
+    color: #000;
+    font-size: 1.2em;
+    border-radius: 30px;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .home .main-btn:hover {
+    background-color: #000;
+    color: #fff;
+  }
+  
+  .downarrow {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .downarrow a {
+    color: #fff;
+    font-size: 2em;
+  }
+
+  .main-text {
+    color: var(--text-color);
+    position: absolute;
+    top: 30%;
+    left: 0.9%;
+}
+
+
+.main-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1rem;
+    text-decoration: none;
+   
+}
+ /* cover end*/
+
+ /* aboutus start */
+ .about{
+  background-color: rgb(15, 15, 15);
+}
+.aboutus{
+  margin-top: 50px;
+  text-align: center;
+  
+}
+.aboutus h3{
+  color: #FF9933;
+  font-size: 25px;
+  text-transform: capitalize;
+  text-align: center;
+  font-weight: 1000;
+}
+
+.aboutus p{
+  color: #707070;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25px;
+  margin-bottom: 10px;
+}
+.aboutus h2{
+  font-size: 22px;
+  color: #000;
+  font-weight: 400;
+  text-transform: capitalize;
+  margin-bottom: 2px;
+}
+ /* aboutus end */
+
+ /* menu start */
+ .menu{
+  margin-top: 50px;
+  text-align: center;
+  
+}
+.menu h3{
+  color: #FF9933;
+  font-size: 25px;
+  text-transform: capitalize;
+  text-align: center;
+  font-weight: 1000;
+}
+
+.product{
+  width: 100%;
+}
+
+.product .product-img{
+  width: 290px;
+  background-color:#EAEDED;
+  box-shadow: 0 10px 20px rgba(0,0,0, 0.3);
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  text-align: center;
+  display: inline-block;
+  margin: 24px;
+  transition: all .40s;
+}
+.product .product-img img{
+  height: 250px;
+  width: 100%;
+  transition: all .40s;
+}
+.product .product-img img:hover{
+  transform: scale(0.9);
+}
+.Menu{
+  text-align: center;
+  font-size: 30px ;
+  margin-top: 30px ;
+}
+.price{
+  text-align: 50%;
+  height: 50px;
+  margin-top: 30px;  
+   
+}
+
+.product h3 {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.product p {
+  margin-top: 5px;
+  font-size: 15px;
+  color:#2c2c2c;
+}
+.product button {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #fff;
+  color: #000;
+  font-size: 12px;
+  border-radius:  5px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.product button:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+ /* menu end */
+
+ /* end text start */
+ .end-text{
+  margin-top: 30px;
+   background-color: rgb(15, 15, 15);
+   text-align: center;
+  padding: 20px;
+}
+.end-text p{
+   color: white;
+   text-transform: capitalize;
+}
+ /* end text end */
+
+ /* contact start */
+ .contact{
+  background-color:rgb(15, 15, 15) ;
+
+}
+.contact-info{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.contact-info p{
+  color: white;
+  font-size:14px ;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all .43s;
+}
+.contact-info p:hover{
+  color: #ee1c47;
+}
+.social-icon i{
+  color: white;
+  margin-right: 10px;
+  font-size:20px ;
+  transition: all .42s;
+}
+.social-icon i:hover{
+  color: #ee1c47;
+  transform: scale(1.3);
+}
+ /* contact end */
+
+ @media only screen and (max-width: 320px) {
+  header {
+      padding: 10px;
+  }
+
+  .logo {
+      margin-right: 20px;
+  }
+
+  .menu-icon {
+      display: block;
+  }
+
+  .navbar {
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      background-color: rgb(15, 15, 15);
+      text-align: center;
+      box-shadow: 0 0 14px rgba(0, 0, 0, 0.3);
+  }
+
+  .navbar li {
+      display: block;
+      margin-bottom: 10px;
+  }
+
+  .icons {
+      display: none;
+  }
+
+  .main-text {
+      top: 20%;
+      left: 5%;
+  }
+
+  .main-text h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+  }
+
+  .main-btn {
+      padding: 8px 15px;
+      font-size: 0.8rem;
+  }
+
+  .cover img {
+      height: auto;
+  }
+
+  .aboutus h3 {
+      font-size: 20px;
+  }
+
+  .aboutus p {
+      font-size: 14px;
+      line-height: 20px;
+  }
+
+  .menu h3 {
+      font-size: 20px;
+  }
+
+  .product .product-img {
+      width: calc(100% - 20px);
+  }
+
+  .end-text p {
+      font-size: 12px;
+  }
+
+  .contact-info p {
+      font-size: 12px;
+  }
+
+  .social-icon i {
+      font-size: 16px;
+  }
+}
